@@ -1,2 +1,5 @@
 .DS_Store
 .env
+
+# puzzle inputs (AoC asks not to share them)
+input.txt
